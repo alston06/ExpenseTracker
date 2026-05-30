@@ -1,0 +1,53 @@
+{
+  "name": "fintrack",
+  "version": "1.0.0",
+  "description": "Personal finance app for Indian users - SMS & statement ingestion",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest --watchAll",
+    "test:ci": "jest"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^6.5.0",
+    "@react-navigation/native": "^6.1.8",
+    "@react-navigation/stack": "^6.3.17",
+    "expo": "^51.0.0",
+    "expo-router": "^3.5.0",
+    "expo-document-picker": "^13.0.0",
+    "expo-file-system": "^16.0.0",
+    "expo-permissions": "^14.2.1",
+    "expo-safe-area-context": "^12.0.0",
+    "expo-status-bar": "^1.12.0",
+    "react": "^18.2.0",
+    "react-native": "^0.74.0",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-reanimated": "^3.8.0",
+    "react-native-safe-area-context": "^4.8.0",
+    "react-native-screens": "^3.31.0",
+    "react-native-svg": "^14.1.0",
+    "react-native-svg-charts": "^5.4.0",
+    "expo-sqlite": "^13.0.0",
+    "sql-bricks": "^2.0.0",
+    "expo-crypto": "^12.0.0",
+    "expo-biometric": "^2.3.0",
+    "xlsx": "^0.18.5",
+    "papaparse": "^5.4.1",
+    "levenshtein-edit-distance": "^2.0.5",
+    "date-fns": "^3.0.0",
+    "zustand": "^4.4.0",
+    "react-native-toast-notifications": "^3.3.0",
+    "react-native-chart-kit": "^6.12.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@testing-library/react-native": "^12.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.74.0",
+    "jest": "^29.7.0",
+    "typescript": "^5.3.0"
+  }
+}
